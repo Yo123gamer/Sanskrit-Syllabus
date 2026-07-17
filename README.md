@@ -1,0 +1,2 @@
+# Sanskrit-Syllabus
+Sanskrit syllabus
